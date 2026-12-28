@@ -29,8 +29,8 @@ try:
     except NotImplementedError:
         from circuitpython_typing.pwmio import PWMOut
 
-except ImportError:
-    pass
+except (ImportError, RuntimeError):
+    PWMOut = None
 
 __version__ = "0.0.0+auto.0"
 __repo__ = "https://github.com/adafruit/Adafruit_CircuitPython_Motor.git"
