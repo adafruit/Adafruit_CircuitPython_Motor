@@ -21,8 +21,8 @@ try:
     except NotImplementedError:
         from circuitpython_typing.pwmio import PWMOut
 
-except (ImportError, NotImplementedError):
-    pass
+except (ImportError, NotImplementedError, RuntimeError):
+    PWMOut = None
 
 
 __version__ = "0.0.0+auto.0"
